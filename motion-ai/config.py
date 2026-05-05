@@ -1,0 +1,10 @@
+MIMIC_MODEL = "stabilityai/stable-video-diffusion-img2vid-xt"
+DWPOSE_MODEL = "yzd-v/DWPose"
+IP_ADAPTER_MODEL = "h94/IP-Adapter"
+INSTANTID_MODEL = "InstantX/InstantID"
+INPUT_IMAGE = "input/character.png"
+INPUT_VIDEO = "input/motion.mp4"
+OUTPUT_VIDEO = "output/final.mp4"
+FPS = 24
+WIDTH = 1920
+HEIGHT = 1080

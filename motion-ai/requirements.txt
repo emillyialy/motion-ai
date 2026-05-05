@@ -1,0 +1,15 @@
+torch
+torchvision
+diffusers
+transformers
+accelerate
+opencv-python
+numpy
+pillow
+imageio
+imageio-ffmpeg
+gradio
+insightface
+onnxruntime
+controlnet_aux
+huggingface_hub
